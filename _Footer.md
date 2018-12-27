@@ -1,1 +1,1 @@
-Looking for How to add another currency ?
+Looking for https://github.com/Pubfred/WalletGenerator.net/wiki/How-to-add-a-new-currency   ??
