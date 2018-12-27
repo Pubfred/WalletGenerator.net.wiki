@@ -1,0 +1,1 @@
+Looking for How to add another currency ?
